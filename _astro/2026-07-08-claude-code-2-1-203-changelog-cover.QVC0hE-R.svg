@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="383" viewBox="0 0 900 383">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.55" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="383" fill="url(#bg)"/>
+  <rect x="48" y="42" width="804" height="299" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+  <text x="78" y="105" fill="#a7f3d0" font-family="Arial, 'PingFang SC', sans-serif" font-size="24" font-weight="700">Claude Code 2.1.203</text>
+  <text x="78" y="174" fill="#ffffff" font-family="Arial, 'PingFang SC', sans-serif" font-size="46" font-weight="800">37 项修复</text>
+  <text x="78" y="232" fill="#ffffff" font-family="Arial, 'PingFang SC', sans-serif" font-size="42" font-weight="800">后台 Agent 稳定性大幅提升</text>
+  <text x="78" y="290" fill="#d1fae5" font-family="Arial, 'PingFang SC', sans-serif" font-size="22">macOS 卡顿修复 · worktree 隔离 · MCP roots/list 增强</text>
+  <circle cx="760" cy="122" r="54" fill="#34d399" opacity="0.9"/>
+  <text x="731" y="141" fill="#052e2b" font-family="Arial, sans-serif" font-size="54" font-weight="800">AI</text>
+  <path d="M690 248h128M690 278h94M690 308h116" stroke="#a7f3d0" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+</svg>

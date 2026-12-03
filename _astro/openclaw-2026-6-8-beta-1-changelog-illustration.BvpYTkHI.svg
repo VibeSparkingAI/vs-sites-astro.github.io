@@ -1,0 +1,54 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="210" y1="80" x2="1390" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111D"/>
+      <stop offset="1" stop-color="#132E48"/>
+    </linearGradient>
+    <linearGradient id="node" x1="520" y1="280" x2="1080" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13283D"/>
+      <stop offset="1" stop-color="#1B4464"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="380" y1="430" x2="1220" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2EE6D6" stop-opacity="0.1"/>
+      <stop offset="0.45" stop-color="#2EE6D6" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#F7A44A" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg2)"/>
+  <circle cx="1200" cy="180" r="240" fill="#F7A44A" fill-opacity="0.08"/>
+  <circle cx="330" cy="250" r="180" fill="#2EE6D6" fill-opacity="0.08"/>
+  <rect x="180" y="170" width="1240" height="560" rx="38" fill="url(#node)" stroke="#5DDFFF" stroke-opacity="0.18"/>
+  <rect x="250" y="240" width="280" height="140" rx="26" fill="#0E1E2F" stroke="#2EE6D6" stroke-opacity="0.32"/>
+  <rect x="1070" y="240" width="280" height="140" rx="26" fill="#0E1E2F" stroke="#F7A44A" stroke-opacity="0.32"/>
+  <rect x="250" y="520" width="280" height="140" rx="26" fill="#0E1E2F" stroke="#8CE8FF" stroke-opacity="0.32"/>
+  <rect x="1070" y="520" width="280" height="140" rx="26" fill="#0E1E2F" stroke="#2EE6D6" stroke-opacity="0.32"/>
+  <rect x="590" y="250" width="420" height="420" rx="34" fill="#09131C" stroke="#62D9FF" stroke-opacity="0.3"/>
+  <circle cx="800" cy="460" r="104" fill="#122235" stroke="#2EE6D6" stroke-opacity="0.9" stroke-width="4"/>
+  <circle cx="800" cy="460" r="54" fill="#173047" stroke="#F7A44A" stroke-opacity="0.95" stroke-width="4"/>
+  <path d="M800 352V392" stroke="#2EE6D6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M800 528V568" stroke="#F7A44A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M698 460H740" stroke="#2EE6D6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M860 460H902" stroke="#F7A44A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M390 310H590" stroke="url(#beam)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1010 310H1210" stroke="url(#beam)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M390 590H590" stroke="url(#beam)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1010 590H1210" stroke="url(#beam)" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="590" cy="310" r="12" fill="#2EE6D6"/>
+  <circle cx="1010" cy="310" r="12" fill="#F7A44A"/>
+  <circle cx="590" cy="590" r="12" fill="#8CE8FF"/>
+  <circle cx="1010" cy="590" r="12" fill="#2EE6D6"/>
+  <rect x="288" y="278" width="112" height="14" rx="7" fill="#2EE6D6" fill-opacity="0.68"/>
+  <rect x="288" y="304" width="72" height="10" rx="5" fill="#8CE8FF" fill-opacity="0.52"/>
+  <rect x="288" y="330" width="148" height="10" rx="5" fill="#F7A44A" fill-opacity="0.42"/>
+  <rect x="1108" y="278" width="114" height="14" rx="7" fill="#F7A44A" fill-opacity="0.72"/>
+  <rect x="1108" y="304" width="92" height="10" rx="5" fill="#8CE8FF" fill-opacity="0.52"/>
+  <rect x="1108" y="330" width="150" height="10" rx="5" fill="#2EE6D6" fill-opacity="0.42"/>
+  <rect x="288" y="558" width="100" height="14" rx="7" fill="#8CE8FF" fill-opacity="0.68"/>
+  <rect x="288" y="584" width="142" height="10" rx="5" fill="#2EE6D6" fill-opacity="0.5"/>
+  <rect x="288" y="610" width="82" height="10" rx="5" fill="#F7A44A" fill-opacity="0.42"/>
+  <rect x="1108" y="558" width="116" height="14" rx="7" fill="#2EE6D6" fill-opacity="0.72"/>
+  <rect x="1108" y="584" width="150" height="10" rx="5" fill="#8CE8FF" fill-opacity="0.5"/>
+  <rect x="1108" y="610" width="84" height="10" rx="5" fill="#F7A44A" fill-opacity="0.42"/>
+  <path d="M240 760C360 700 470 690 590 678C710 666 890 664 1010 674C1130 684 1235 707 1360 760" stroke="#2EE6D6" stroke-opacity="0.16" stroke-width="3" stroke-dasharray="8 12"/>
+  <path d="M250 790C390 744 500 737 620 724C740 711 860 708 980 716C1100 724 1210 745 1350 790" stroke="#F7A44A" stroke-opacity="0.13" stroke-width="3" stroke-dasharray="6 10"/>
+</svg>

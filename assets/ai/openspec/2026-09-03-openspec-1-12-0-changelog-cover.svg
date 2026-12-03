@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="383" viewBox="0 0 900 383">
+  <rect width="900" height="383" fill="#f4f1e8"/>
+  <rect x="0" width="18" height="383" fill="#2457d6"/>
+  <circle cx="790" cy="90" r="125" fill="#dce5ff"/>
+  <path d="M690 322h170" stroke="#2457d6" stroke-width="6"/>
+  <text x="64" y="68" font-family="Arial, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#2457d6">OPENSPEC · RELEASE NOTES</text>
+  <text x="64" y="150" font-family="Arial, PingFang SC, sans-serif" font-size="55" font-weight="800" fill="#15203b">OpenSpec v1.12.0</text>
+  <text x="64" y="207" font-family="Arial, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#15203b">批量校验报告与更聪明的探索引导</text>
+  <text x="64" y="275" font-family="Arial, PingFang SC, sans-serif" font-size="20" fill="#46516c">2 项新特性 · 6 项修复 · 低风险增强</text>
+  <g font-family="Arial, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#fff">
+    <rect x="64" y="310" width="158" height="34" rx="17" fill="#2457d6"/><text x="86" y="333">REPORT FINDINGS</text>
+    <rect x="236" y="310" width="128" height="34" rx="17" fill="#15203b"/><text x="258" y="333">SOURCECRAFT</text>
+    <rect x="378" y="310" width="158" height="34" rx="17" fill="#5b6f9e"/><text x="400" y="333">SMARTER EXPLORE</text>
+  </g>
+</svg>
